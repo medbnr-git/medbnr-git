@@ -1,89 +1,57 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1f1f1f&height=200&section=header&text=medbnr&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Embedded Systems Engineer%20%E2%80%A2%20Coder%20%E2%80%A2%20Creator&descAlignY=58&descSize=18" alt="header"/>
-</p>
+## Data lab notebook
+
+<div align="center">
+
+# Mohammed Benouar
+
+> Embedded Systems engineer
 
 <p align="center">
-  <a href="https://medbnr.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+medbnr+%F0%9F%91%8B;Welcome+to+my+GitHub;Check+out+medbnr.com" alt="Typing SVG" />
-  </a>
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=medbnr-git"><img src="https://www.gitskins.com/api/section/hero?username=medbnr-git&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F118079334%3Fu%3De336f6b4c6b096d38184ab6771f324d794b552f9%26v%3D4" alt="medbnr-git hero visual" /></a>
 </p>
 
-<br>
+</div>
 
----
-
-<h3 align="center">Connect With Me</h3>
+## Evidence
 
 <p align="center">
-  <a href="https://medbnr.com">
-    <img src="https://img.shields.io/badge/Website-medbnr.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
-  </a>
-  <a href="https://github.com/medbnr-git">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://t.me/medbnr">
-    <img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram"/>
-  </a>
-  <a href="mailto:moh@medbnr.com">
-    <img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail"/>
-  </a>
-  <a href="https://linkedin.com/in/medbnr>
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
-  </a>
-  <a href="https://instagram.com/_medbnr">
-    <img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram"/>
-  </a>
-  
+  <img src="https://www.gitskins.com/api/section/stats?username=medbnr-git&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F118079334%3Fu%3De336f6b4c6b096d38184ab6771f324d794b552f9%26v%3D4" alt="medbnr-git stats visual" />
 </p>
 
-<br>
+<p><code>18 contributions</code> · <code>1 day streak</code></p>
 
----
+## Methods and tools
 
-<h3 align="center">Tech Stack & Tools</h3>
+- **HTML** · 76%
+- **CSS** · 21%
+- **JavaScript** · 3%
+
+## Research notes
+
+<details open>
+<summary><b>profile.manifest</b></summary>
+
+```yaml
+name: Mohammed Benouar
+focus: public experiments
+languages: [HTML, CSS, JavaScript]
+repositories: 3
+```
+
+</details>
+
+## Experiments
+
+- **[medbnr-git](https://github.com/medbnr-git/medbnr-git)** — Featured public work · ⭐ 0
+- **[signature](https://github.com/medbnr-git/signature)** — Featured public work · ⭐ 0
+- **[BENOUARMohamed.github.io](https://github.com/medbnr-git/BENOUARMohamed.github.io)** — Featured public work · ⭐ 0
+
+## Compare notes
 
 <p align="center">
-  <!-- Edit the list: https://github.com/tandpfun/skill-icons#icons-list -->
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,git,github,linux,vscode,docker&perline=6" alt="My Skills"/>
-  </a>
+  <img src="https://www.gitskins.com/api/section/social?username=medbnr-git&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F118079334%3Fu%3De336f6b4c6b096d38184ab6771f324d794b552f9%26v%3D4" alt="medbnr-git social visual" />
 </p>
 
-<br>
+<a href="https://github.com/medbnr-git">GitHub</a> · <a href="https://medbnr.com">Website</a>
 
----
-
-<h3 align="center">GitHub Stats</h3>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=medbnr-git&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=medbnr-git&show_icons=true&theme=default&hide_border=true" />
-    <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=medbnr-git&show_icons=true&theme=github_dark&hide_border=true" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=medbnr-git&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=medbnr-git&layout=compact&theme=default&hide_border=true" />
-    <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=medbnr-git&layout=compact&theme=github_dark&hide_border=true" />
-  </picture>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=medbnr-git&theme=github-dark&hide_border=true" alt="GitHub streak"/>
-</p>
-
-<br>
-
----
-
-<h3 align="center">Contribution Activity</h3>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=medbnr-git&theme=github-compact&hide_border=true&area=true" alt="Contribution graph"/>
-</p>
-
-<br>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f1f1f,100:000000&height=100&section=footer" alt="footer"/>
-</p>
+<p align="center"><sub>Mohammed Benouar · Data profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=medbnr-git">GitSkins</a></sub></p>
