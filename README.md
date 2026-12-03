@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1f1f1f&height=200&section=header&text=medbnr&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20Creator&descAlignY=58&descSize=18" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1f1f1f&height=200&section=header&text=medbnr&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Embedded Systems Engineer%20%E2%80%A2%20Coder%20%E2%80%A2%20Creator&descAlignY=58&descSize=18" alt="header"/>
 </p>
 
 <p align="center">
@@ -21,24 +21,19 @@
   <a href="https://github.com/medbnr-git">
     <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <!-- Add your own links below, then remove the comment marks -->
-  <!--
-  <a href="https://t.me/YOUR_USERNAME">
+  <a href="https://t.me/medbnr">
     <img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram"/>
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:moh@medbnr.com">
     <img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail"/>
   </a>
-  <a href="https://linkedin.com/in/YOUR_USERNAME">
+  <a href="https://linkedin.com/in/medbnr>
     <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
   </a>
-  <a href="https://instagram.com/YOUR_USERNAME">
+  <a href="https://instagram.com/_medbnr">
     <img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram"/>
   </a>
-  <a href="https://discord.gg/YOUR_INVITE">
-    <img src="https://img.shields.io/badge/Discord-000000?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord"/>
-  </a>
-  -->
+  
 </p>
 
 <br>
