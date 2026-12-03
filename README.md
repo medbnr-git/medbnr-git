@@ -1,30 +1,94 @@
-<div align="center">
-
-<a href="https://medbnr.com"><img src="./cards/hero.svg" width="100%" alt="Mohammed Benouar — Embedded Systems Engineer" /></a>
-
-<a href="https://medbnr.com"><img src="./cards/btn-cv.svg" height="46" alt="Download CV" /></a>&nbsp;&nbsp;<a href="https://medbnr.com/#projects"><img src="./cards/btn-project.svg" height="46" alt="Start project" /></a>
-
-</div>
-
-<img src="./cards/h-about.svg" width="100%" alt="About" />
-<img src="./cards/about.svg" width="100%" alt="About me" />
-
-<img src="./cards/h-worlds.svg" width="100%" alt="What I do" />
-<a href="https://medbnr.com/#skills"><img src="./cards/tile-embedded.svg" width="32.5%" alt="Embedded" /></a>
-<a href="https://medbnr.com/#projects"><img src="./cards/tile-ai.svg" width="32.5%" alt="AI" /></a>
-<a href="https://medbnr.com/#contact"><img src="./cards/tile-iot.svg" width="32.5%" alt="IoT" /></a>
-
-<img src="./cards/h-skills.svg" width="100%" alt="Skills" />
-<img src="./cards/skills.svg" width="100%" alt="Skills" />
-
-<img src="./cards/h-projects.svg" width="100%" alt="Projects" />
-<a href="https://github.com/medbnr-git/BENOUARMohamed.github.io"><img src="./cards/repo-site.svg" width="49.5%" alt="BENOUARMohamed.github.io" /></a>
-<a href="https://github.com/medbnr-git/signature"><img src="./cards/repo-signature.svg" width="49.5%" alt="signature" /></a>
-
-<img src="./cards/h-stats.svg" width="100%" alt="Stats" />
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=medbnr-git&show_icons=true&hide_border=true&bg_color=0a0f14&title_color=00e5ff&icon_color=ff6b2b&text_color=9aa4b2" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=medbnr-git&layout=compact&hide_border=true&bg_color=0a0f14&title_color=00e5ff&text_color=9aa4b2" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1f1f1f&height=200&section=header&text=medbnr&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20Creator&descAlignY=58&descSize=18" alt="header"/>
 </p>
 
-<a href="https://medbnr.com"><img src="./cards/contact.svg" width="100%" alt="Contact — medbnr.com" /></a>
+<p align="center">
+  <a href="https://medbnr.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+medbnr+%F0%9F%91%8B;Welcome+to+my+GitHub;Check+out+medbnr.com" alt="Typing SVG" />
+  </a>
+</p>
+
+<br>
+
+---
+
+<h3 align="center">Connect With Me</h3>
+
+<p align="center">
+  <a href="https://medbnr.com">
+    <img src="https://img.shields.io/badge/Website-medbnr.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
+  </a>
+  <a href="https://github.com/medbnr-git">
+    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <!-- Add your own links below, then remove the comment marks -->
+  <!--
+  <a href="https://t.me/YOUR_USERNAME">
+    <img src="https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram"/>
+  </a>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail"/>
+  </a>
+  <a href="https://linkedin.com/in/YOUR_USERNAME">
+    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
+  </a>
+  <a href="https://instagram.com/YOUR_USERNAME">
+    <img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram"/>
+  </a>
+  <a href="https://discord.gg/YOUR_INVITE">
+    <img src="https://img.shields.io/badge/Discord-000000?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord"/>
+  </a>
+  -->
+</p>
+
+<br>
+
+---
+
+<h3 align="center">Tech Stack & Tools</h3>
+
+<p align="center">
+  <!-- Edit the list: https://github.com/tandpfun/skill-icons#icons-list -->
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,git,github,linux,vscode,docker&perline=6" alt="My Skills"/>
+  </a>
+</p>
+
+<br>
+
+---
+
+<h3 align="center">GitHub Stats</h3>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=medbnr-git&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=medbnr-git&show_icons=true&theme=default&hide_border=true" />
+    <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=medbnr-git&show_icons=true&theme=github_dark&hide_border=true" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=medbnr-git&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=medbnr-git&layout=compact&theme=default&hide_border=true" />
+    <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=medbnr-git&layout=compact&theme=github_dark&hide_border=true" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=medbnr-git&theme=github-dark&hide_border=true" alt="GitHub streak"/>
+</p>
+
+<br>
+
+---
+
+<h3 align="center">Contribution Activity</h3>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=medbnr-git&theme=github-compact&hide_border=true&area=true" alt="Contribution graph"/>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f1f1f,100:000000&height=100&section=footer" alt="footer"/>
+</p>
